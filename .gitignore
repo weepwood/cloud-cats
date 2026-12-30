@@ -1,0 +1,12 @@
+.workbuddy/
+*.miora
+.env*
+node_modules/
+*.zip
+*.log
+/*.jpg
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+test-results/

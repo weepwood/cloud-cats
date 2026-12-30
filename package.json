@@ -1,0 +1,14 @@
+{
+  "name": "cloud-cats",
+  "version": "1.2.0",
+  "private": true,
+  "description": "云岛猫炮队 · 云海风车谷，12 关弹弓物理游戏",
+  "homepage": "https://weepwood.github.io/cloud-cats/",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "npm run build && node tests/chapter.cjs && node tests/verify.cjs && node tests/feedback.cjs",
+    "format": "prettier --write src tests build.mjs"
+  },
+  "dependencies": {"matter-js": "0.20.0"},
+  "devDependencies": {"playwright": "1.66.1", "prettier": "3.5.3"}
+}
